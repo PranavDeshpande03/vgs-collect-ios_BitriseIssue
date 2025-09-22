@@ -71,8 +71,8 @@ import Foundation
     
     // MARK: - VGSDateConfigurationProtocol implementation
     public var inputSource: VGSTextFieldInputSource = .datePicker
-    nonisolated public var inputDateFormat: VGSDateFormat?
-    nonisolated public var outputDateFormat: VGSDateFormat?
+    public var inputDateFormat: VGSDateFormat?
+    public var outputDateFormat: VGSDateFormat?
     
     // MARK: - VGSFormatSerializableProtocol implementation
     public var serializers: [VGSFormatSerializerProtocol] = []
